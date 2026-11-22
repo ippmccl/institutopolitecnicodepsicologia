@@ -32,7 +32,7 @@
 
 - [Formación](https://www.institutopolitecnicodepsicologia.es/formacion/index.html): cursos de psicología online con evaluación y certificado para profesionales de la educación, la salud y el ámbito psicosocial.
 - [Recursos digitales](https://www.institutopolitecnicodepsicologia.es/recursos-digitales/index.html): guías y cuadernos descargables para adultos, familias y profesionales.
-- [Acceso PsicoApp](https://psicoapp-theta.vercel.app): área privada para pacientes y profesionales.
+- [Acceso PsicoApp](https://app.institutopolitecnicodepsicologia.es): área privada para pacientes y profesionales.
 
 ## Recursos para niños (gratuitos)
 
