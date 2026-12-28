@@ -98,7 +98,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
         window.location.href = mailtoUrl;
         if (statusOk) statusOk.style.display = "block";
-        form.reset();
+        /* No se vacía el formulario: si no se abre el correo, la persona conserva lo escrito. */
         return;
       }
 
