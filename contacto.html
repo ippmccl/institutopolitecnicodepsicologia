@@ -3,14 +3,14 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Contacto | Psicóloga online M. Carmen Cabello</title>
-<meta name="description" content="Contacta con M. Carmen Cabello León, psicóloga online: reserva tu sesión de terapia individual, o pregunta por un Recorrido Guiado® o un recurso digital.">
+<title>Primera llamada gratuita | Psicóloga online M. Carmen Cabello</title>
+<meta name="description" content="Pide una llamada gratuita de unos 15 minutos con M. Carmen Cabello León, Psicóloga General Sanitaria. Terapia online individual, familiar y en grupo.">
 <link rel="canonical" href="https://www.institutopolitecnicodepsicologia.es/contacto.html">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="es_ES">
 <meta property="og:site_name" content="Instituto Politécnico de Psicología">
-<meta property="og:title" content="Contacto | Psicóloga online M. Carmen Cabello">
-<meta property="og:description" content="Contacta con M. Carmen Cabello León, psicóloga online: reserva tu sesión de terapia individual, o pregunta por un Recorrido Guiado® o un recurso digital.">
+<meta property="og:title" content="Primera llamada gratuita | Psicóloga online M. Carmen Cabello">
+<meta property="og:description" content="Pide una llamada gratuita de unos 15 minutos con M. Carmen Cabello León, Psicóloga General Sanitaria. Terapia online individual, familiar y en grupo.">
 <meta property="og:url" content="https://www.institutopolitecnicodepsicologia.es/contacto.html">
 <meta property="og:image" content="https://www.institutopolitecnicodepsicologia.es/assets/img/mariposa-ipp-og.png">
 <meta name="twitter:card" content="summary">
@@ -30,7 +30,7 @@
       "@id": "https://www.institutopolitecnicodepsicologia.es/contacto.html",
       "url": "https://www.institutopolitecnicodepsicologia.es/contacto.html",
       "name": "Contacto",
-      "description": "Contacta con M. Carmen Cabello León, psicóloga online: reserva tu sesión de terapia individual, o pregunta por un Recorrido Guiado® o un recurso digital.",
+      "description": "Pide una llamada gratuita de unos 15 minutos con M. Carmen Cabello León, Psicóloga General Sanitaria. Terapia online individual, familiar y en grupo.",
       "inLanguage": "es-ES",
       "isPartOf": {
         "@id": "https://www.institutopolitecnicodepsicologia.es/#website"
@@ -134,16 +134,21 @@
 
   <section class="hero" style="padding-bottom:40px;">
     <div class="container">
-            <h1>Contacta</h1>
-      <p class="lead">Respondo lo antes posible en horario laborable.</p>
+            <h1>Pide tu primera llamada gratuita</h1>
+      <p class="lead">Son unos 15 minutos para que me cuentes qué ocurre y veamos cómo puedo ayudarte.</p>
+      <p class="btn-row">
+        <a href="https://wa.me/34644467353?text=Hola%2C%20quiero%20pedir%20la%20primera%20llamada%20gratuita." target="_blank" rel="noopener" class="btn btn-primary">Pedir mi llamada por WhatsApp</a>
+        <a href="tel:+34644467353" class="btn btn-secondary">Llamar al 644 46 73 53</a>
+      </p>
+      <p>Respondo lo antes posible en horario laborable. La llamada es orientativa, no una sesión de terapia.</p>
     </div>
   </section>
   <section>
     <div class="container split" style="align-items:flex-start;">
       <div class="form-card">
         <form id="contact-form" data-mode="mailto" data-mailto="institutopolitecnicopsicologia@gmail.com" method="POST">
-          <div class="form-status ok">Se ha abierto tu programa de correo con el mensaje ya preparado: solo tienes que darle a enviar. Si no se ha abierto nada, escríbenos directamente a institutopolitecnicopsicologia@gmail.com.</div>
-          <div class="form-status error">Ha habido un error. Vuelve a intentarlo o escríbenos por WhatsApp o email.</div>
+          <div class="form-status ok">Se ha abierto tu programa de correo con el mensaje ya preparado: solo tienes que darle a enviar. Si no se ha abierto nada, escríbeme directamente a institutopolitecnicopsicologia@gmail.com.</div>
+          <div class="form-status error">Ha habido un error. Vuelve a intentarlo o escríbeme por WhatsApp o email.</div>
           <label for="nombre">Nombre *</label>
           <input type="text" id="nombre" name="nombre" required>
           <label for="email">Correo electrónico *</label>
@@ -153,9 +158,12 @@
           <label for="motivo">Motivo de la consulta *</label>
           <select id="motivo" name="motivo" required>
             <option value="">Selecciona una opción</option>
+            <option>Primera llamada gratuita</option>
             <option>Sesión online — adolescentes</option>
             <option>Sesión online — adultos</option>
             <option>Sesión online — tercera edad</option>
+            <option>Terapia familiar online</option>
+            <option>Grupos online</option>
             <option>Neuropsicología (evaluación presencial en Espai Salut)</option>
             <option>Recorrido Guiado®</option>
             <option>Recursos digitales</option>
@@ -163,19 +171,21 @@
             <option>Otra consulta</option>
           </select>
           <label for="mensaje">Mensaje *</label>
-          <textarea id="mensaje" name="mensaje" required></textarea>
+          <p class="form-note" id="mensaje-nota">Basta con unas líneas. No incluyas datos clínicos: lo hablaremos en la llamada.</p>
+          <textarea id="mensaje" name="mensaje" aria-describedby="mensaje-nota" required></textarea>
           <p class="form-note">He leído y acepto la <a href="politica-privacidad.html">Política de Privacidad</a>. Consiento el tratamiento de mis datos personales para gestionar mi consulta, conforme al RGPD. *Campo obligatorio.</p>
           <label style="display:flex; align-items:center; gap:8px; font-weight:400;"><input type="checkbox" required style="width:auto; margin:0;"> Acepto la política de privacidad *</label>
-          <button type="submit" class="btn btn-primary btn-block" style="margin-top:10px;">Enviar mensaje</button>
+          <button type="submit" class="btn btn-primary btn-block" style="margin-top:10px;">Abrir mi correo para enviarlo</button>
         </form>
       </div>
       <div>
         <img src="assets/img/foto-yo-rosa-600.webp" width="600" height="1066" alt="M. Carmen Cabello León, Psicóloga General Sanitaria" style="max-width:300px; height:auto; margin-bottom:24px;">
         <h3>Otras formas de contactar</h3>
-        <p><strong>WhatsApp:</strong> <a href="https://wa.link/rak9uo" target="_blank" rel="noopener">Escríbenos directamente</a></p>
+        <p><strong>WhatsApp:</strong> <a href="https://wa.link/rak9uo" target="_blank" rel="noopener">Escríbeme por WhatsApp</a></p>
         <p><strong>Email:</strong> <a href="mailto:institutopolitecnicopsicologia@gmail.com">institutopolitecnicopsicologia@gmail.com</a></p>
         <p><strong>Teléfono:</strong> <a href="tel:+34644467353">644 46 73 53</a></p>
-        <p style="margin-top:24px; color:var(--color-text-soft);">Muchas veces no se sabe muy bien cómo explicar lo que ocurre. No pasa nada: escribe lo que puedas y lo hablamos con calma.</p>
+        <p style="margin-top:24px; color:var(--color-text-soft);">No hace falta que sepas explicarlo. Escríbeme que quieres una llamada y lo hablamos con calma.</p>
+        <p>Este contacto no atiende urgencias. En España, llama al 112 y, si tienes ideas de suicidio, al 024.</p>
       </div>
     </div>
   </section>
